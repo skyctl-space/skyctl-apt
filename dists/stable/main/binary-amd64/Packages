@@ -1,0 +1,544 @@
+Package: skyctl-driver-playerone
+Architecture: amd64
+Version: 1.2.3-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 139
+Depends: libc6 (>= 2.35), libstdc++6, libgcc-s1, libudev1
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.30.1)
+Filename: pool/main/amd64/skyctl-driver-playerone_1.2.3-1_amd64.deb
+Size: 48798
+MD5sum: d9e5fafecf182d3ab6c68f03a2b6c040
+SHA1: 02a8fba0464e716d5c3c09437391972b4e82d9ee
+SHA256: c2d28dc70c083a9dc08082b7b9e4a5db8c7e5e9394ffcdc27605ca61c518132d
+SHA512: c83c4cb11e22637b69584f5400d52532550fe728aed0ae6df255e1b4a50bc82ae677f7c55ae3de0af41a74c0d32f69e1965f1480c4ad5f50599594352e8a7db2
+Homepage: https://skyctl.app
+Description: SkyCtl driver: Player One's filter wheel library (libPlayerOnePW)
+ Player One's SDK library for SkyCtl (SDK version 1.2.3), in a package of its own so that it can be
+ updated without the app and the app without it. The app depends on it. Installed in
+ /opt/skyctl/lib, the private folder the app looks in first; nothing is put in the
+ system library path. The vendor's licence or acknowledgement is in
+ /usr/share/doc/skyctl-driver-playerone/.
+
+Package: skyctl-driver-playerone
+Architecture: amd64
+Version: 1.2.3-2
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 139
+Depends: libc6 (>= 2.35), libstdc++6, libgcc-s1, libudev1
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.31.1)
+Filename: pool/main/amd64/skyctl-driver-playerone_1.2.3-2_amd64.deb
+Size: 48800
+MD5sum: a2e89ce72655cc1075a263ee1aa54270
+SHA1: 09a621e768ec9e818637935674c0d3b58ac70117
+SHA256: 296d064ed1d34f62673e2eece698b2337c0df2d18758c2320e1227f1f8b10b96
+SHA512: 0773019c439a6e6ab887f1fc6999435dc00323ce9cfb42c64a5df5bf62e1ed16fd0b575bb1b40cd7cdbbec91092f72c10cca29ee796b0e88e0dd8920cf0090c1
+Homepage: https://skyctl.app
+Description: SkyCtl driver: Player One's filter wheel library (libPlayerOnePW)
+ Player One's SDK library for SkyCtl (SDK version 1.2.3), in a package of its own so that it can be
+ updated without the app and the app without it. The app depends on it. Installed in
+ /opt/skyctl/lib, the private folder the app looks in first; nothing is put in the
+ system library path. The vendor's licence or acknowledgement is in
+ /usr/share/doc/skyctl-driver-playerone/.
+
+Package: skyctl-driver-qhy
+Architecture: amd64
+Version: 26.07.28-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 17707
+Depends: libc6 (>= 2.35), libstdc++6, libgcc-s1, libusb-1.0-0
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.30.1)
+Filename: pool/main/amd64/skyctl-driver-qhy_26.07.28-1_amd64.deb
+Size: 6280184
+MD5sum: 44e8aec27db085bf765af511eb788132
+SHA1: 46f1f769ea71566cc26f1d419448b506c23a1ed5
+SHA256: 9fdbf656447896569ae3db8c14d1593f2d3e1413020e1cebdf1f370ff83eb289
+SHA512: df0bec79f3aee7e91e9a082046e85c8756fb29a199e8d543ec3031c1b66f3046aa62e2029bab95b25355e2df3fd0f2bca4cc23047bfabc7ac0873193d1b246ce
+Homepage: https://skyctl.app
+Description: SkyCtl driver: QHY's camera library (libqhyccd) and its camera firmware
+ QHY's SDK library for SkyCtl (SDK version 26.07.28), in a package of its own so that it can be
+ updated without the app and the app without it. The app depends on it. Installed in
+ /opt/skyctl/lib, the private folder the app looks in first; nothing is put in the
+ system library path. The vendor's licence or acknowledgement is in
+ /usr/share/doc/skyctl-driver-qhy/.
+
+Package: skyctl-driver-qhy
+Architecture: amd64
+Version: 26.07.28-2
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 17707
+Depends: libc6 (>= 2.35), libstdc++6, libgcc-s1, libusb-1.0-0
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.31.1)
+Filename: pool/main/amd64/skyctl-driver-qhy_26.07.28-2_amd64.deb
+Size: 6280186
+MD5sum: 99aa3a6d57bc01f8e3ceb90c16e47e21
+SHA1: 33bd7df4c4b1f86fd7b8d8cac37bf1b0e7de08aa
+SHA256: 0013c0a43be244f48c7323cb0fcb8c215891ac4666e2f9d011bdc72db32aa321
+SHA512: 162a0fc995c5d5b2c446874c092590277c6ed9825904faeaabb3eca50957ba140c589f153c0b7e3a05917a6ba5a9dab7ce3695f5b59c38ef1910469f94069a50
+Homepage: https://skyctl.app
+Description: SkyCtl driver: QHY's camera library (libqhyccd) and its camera firmware
+ QHY's SDK library for SkyCtl (SDK version 26.07.28), in a package of its own so that it can be
+ updated without the app and the app without it. The app depends on it. Installed in
+ /opt/skyctl/lib, the private folder the app looks in first; nothing is put in the
+ system library path. The vendor's licence or acknowledgement is in
+ /usr/share/doc/skyctl-driver-qhy/.
+
+Package: skyctl-driver-svbony
+Architecture: amd64
+Version: 1.13.4-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 5333
+Depends: libc6 (>= 2.35), libstdc++6, libgcc-s1, libusb-1.0-0
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.31.1)
+Filename: pool/main/amd64/skyctl-driver-svbony_1.13.4-1_amd64.deb
+Size: 4423102
+MD5sum: ace12c16271ec13cbb3c5a1bf31e3a6b
+SHA1: 1953adf17b90cac82bcb1b47bd8ea2a285558ba3
+SHA256: f09404d2c3eadf2fea4e04d0f9104cb45bcb2d70120c5d3404ec0643034c776d
+SHA512: db248f28bf8f7894ff9ffdc87a9772f49b6afd0f10d00a03b22013ece0cddb0b5a35fd08e815b06214a6cb6f768611f66780dc7f12ac24f64de81cbebba8a617
+Homepage: https://skyctl.app
+Description: SkyCtl driver: SVBONY's camera library (libSVBCameraSDK)
+ SVBONY's SDK library for SkyCtl (SDK version 1.13.4), in a package of its own so that it can be
+ updated without the app and the app without it. The app depends on it. Installed in
+ /opt/skyctl/lib, the private folder the app looks in first; nothing is put in the
+ system library path. The vendor's licence or acknowledgement is in
+ /usr/share/doc/skyctl-driver-svbony/.
+
+Package: skyctl-driver-toupcam
+Architecture: amd64
+Version: 60.33015.20261024-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 67982
+Depends: libc6 (>= 2.35)
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.30.1)
+Filename: pool/main/amd64/skyctl-driver-toupcam_60.33015.20261024-1_amd64.deb
+Size: 17552446
+MD5sum: 183e91b39ec0e1292af7948c48a94aaa
+SHA1: 71b504d6704062d216d2464f32c84aea1885cbd0
+SHA256: dfdc8607428fc131eb6545a048b1b3ce3649c381df10a71a717b5f596b7f70b9
+SHA512: 4090b105d2f9af077840f11257cd64b4cf4b21a55e86ab666ac4a260633ae9af5ceb21f888a9333b78fca7c12604a7e11efc65e34d6872d8283be97b81bf6bf2
+Homepage: https://skyctl.app
+Description: SkyCtl driver: ToupTek's camera and filter wheel library (libtoupcam)
+ ToupTek's SDK library for SkyCtl (SDK version 60.33015.20261024), in a package of its own so that it can be
+ updated without the app and the app without it. The app depends on it. Installed in
+ /opt/skyctl/lib, the private folder the app looks in first; nothing is put in the
+ system library path. The vendor's licence or acknowledgement is in
+ /usr/share/doc/skyctl-driver-toupcam/.
+
+Package: skyctl-driver-toupcam
+Architecture: amd64
+Version: 60.33015.20261024-2
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 67982
+Depends: libc6 (>= 2.35)
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.31.1)
+Filename: pool/main/amd64/skyctl-driver-toupcam_60.33015.20261024-2_amd64.deb
+Size: 17552448
+MD5sum: 39f4a947529c20c2a6116d764e9a265c
+SHA1: 172fb0a46829f3e8e23ed7dc088dea8c16c13dca
+SHA256: 3091a5764debbc684a061efef6ee45b8083854332b57998114b122b837e01292
+SHA512: 85dbc92d214b0b0cb8389a6db6c049da67499e5984ab990d0766cd80f599377e1141bd62e8e911816adf525ed6fd250d8fcc3e88488635e6031ed04ecf38804c
+Homepage: https://skyctl.app
+Description: SkyCtl driver: ToupTek's camera and filter wheel library (libtoupcam)
+ ToupTek's SDK library for SkyCtl (SDK version 60.33015.20261024), in a package of its own so that it can be
+ updated without the app and the app without it. The app depends on it. Installed in
+ /opt/skyctl/lib, the private folder the app looks in first; nothing is put in the
+ system library path. The vendor's licence or acknowledgement is in
+ /usr/share/doc/skyctl-driver-toupcam/.
+
+Package: skyctl-driver-zwo
+Architecture: amd64
+Version: 1.42-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 5915
+Depends: libc6 (>= 2.35), libstdc++6, libgcc-s1, libusb-1.0-0
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.30.1)
+Filename: pool/main/amd64/skyctl-driver-zwo_1.42-1_amd64.deb
+Size: 1672308
+MD5sum: a79c7c122ea44b3247bb3183b5c45f30
+SHA1: bb3508c64ed0277bb6f5231166445eb3694290c1
+SHA256: 6e5bd9d87345b73215e6893c2eb10ebf2a5985d4e521fad145e6c2986ee94303
+SHA512: 84d18a6a54215cd097f9805ba366518f006a86e58e7996adeae2e71f2354c927d4606c770346ff825cb9bfb4cc310e1994dd6e14b092821813ca6aa768c53145
+Homepage: https://skyctl.app
+Description: SkyCtl driver: ZWO's camera, filter wheel, EAF focuser and CAA rotator libraries
+ ZWO's SDK library for SkyCtl (SDK version 1.42), in a package of its own so that it can be
+ updated without the app and the app without it. The app depends on it. Installed in
+ /opt/skyctl/lib, the private folder the app looks in first; nothing is put in the
+ system library path. The vendor's licence or acknowledgement is in
+ /usr/share/doc/skyctl-driver-zwo/.
+
+Package: skyctl-driver-zwo
+Architecture: amd64
+Version: 1.42-2
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 5915
+Depends: libc6 (>= 2.35), libstdc++6, libgcc-s1, libusb-1.0-0
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.31.1)
+Filename: pool/main/amd64/skyctl-driver-zwo_1.42-2_amd64.deb
+Size: 1672312
+MD5sum: d75e5a7541d5499f00ed18b5fb1f2265
+SHA1: dfd8887e87f4407c3b5960c4a210e69554d7d275
+SHA256: 7b19e641f56c9899797e905b37c25e64fe6536e07549118a35b62644609c6344
+SHA512: 0698ec961e556abf54070495b377fcf045b1da6bba21b6e2b82d441d486ba084f9a62b63bfe0d474a2d1157b402086d20f5613902c520cb9d4e7b04e0ed85914
+Homepage: https://skyctl.app
+Description: SkyCtl driver: ZWO's camera, filter wheel, EAF focuser and CAA rotator libraries
+ ZWO's SDK library for SkyCtl (SDK version 1.42), in a package of its own so that it can be
+ updated without the app and the app without it. The app depends on it. Installed in
+ /opt/skyctl/lib, the private folder the app looks in first; nothing is put in the
+ system library path. The vendor's licence or acknowledgement is in
+ /usr/share/doc/skyctl-driver-zwo/.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.25.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 112386
+Depends: ca-certificates, curl, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, python3, usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Breaks: rustflare (<< 0.25.0~)
+Replaces: rustflare (<< 0.25.0~)
+Filename: pool/main/amd64/skyctl_0.25.0-1_amd64.deb
+Size: 15193412
+MD5sum: 6dc1fb05fa5414219b9cec7451bd2616
+SHA1: c4e95c6d09afb5ba0398cace7c9c0cfb28533d51
+SHA256: f537a355c21366c64ea7da0d3b0fd35e29a2580d09f8dee76c41a55ba6ccf399
+SHA512: afc9fab8618dd3850c5aa685475510e97cea0e69c8a0239e8a4d7daa94e6c2612fe32f9de8f03b1f8c6efc5a71028edfb25f73875b824c597e9eafe3069fa1cb
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.26.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 114933
+Depends: ca-certificates, curl, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, python3, usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Breaks: rustflare (<< 0.25.0~)
+Replaces: rustflare (<< 0.25.0~)
+Filename: pool/main/amd64/skyctl_0.26.0-1_amd64.deb
+Size: 15869668
+MD5sum: 30b9ea69ba7304a20a7813790fb68498
+SHA1: fe22e73afcc242fae60ef1a4ee650015f3223ed1
+SHA256: f750f88def6aa900f94813aeb2b4717ac9058c37ab3736ba58e16271616d95f5
+SHA512: 93dc0015196fd40658473ab8b12b88e5afb90b5639d6534cf4e8c01c924c11b520c41feedc1824757089de8d05fb632ee36a7d93ebde049b9c6f8f3c4d102937
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.26.1-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 114883
+Depends: ca-certificates, curl, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, python3, usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Breaks: rustflare (<< 0.25.0~)
+Replaces: rustflare (<< 0.25.0~)
+Filename: pool/main/amd64/skyctl_0.26.1-1_amd64.deb
+Size: 15878976
+MD5sum: 1ea95571eb568f81be1935201fc856c9
+SHA1: a5eb501759d84cd1fd4f6973ea4a4eb25b37e67e
+SHA256: 896afce44f5a97215c5efcd69b558f6f02abbf40e84808aa549a91849d97a8ea
+SHA512: 3bc2e8232ab3886b84f59f91675939c67fb7bcf4de6a3b9aba580f9467a63cd0018474fc001c29726582aa7d48f42d09e99ee3741ef9c4ef1646d99d47d8027a
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.27.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 115002
+Depends: ca-certificates, curl, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, python3, usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.27.0-1_amd64.deb
+Size: 15931124
+MD5sum: c259cdebd7983821220c31e9beb4561b
+SHA1: 5dfa8233856772ec25102a8316ad219b11026733
+SHA256: b40dc398fcbcc22213cd1e0d15e14b8f0de8f1a4319dab3c5c67210a7ec0eb1a
+SHA512: 41d23bd1aa952dee695cbcd3a1573660d55ab905f9739a045f364b05a27506ddd0c3d6244b11bb5bc5c6e3d7f874c92c987c4d48a50da614d8fe092d660b957f
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.28.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 119202
+Depends: ca-certificates, curl, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, python3, usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.28.0-1_amd64.deb
+Size: 18299836
+MD5sum: 3e36a24419aff232f36f6d19b533c7d8
+SHA1: 79c030835abc7d21a12f0632aa13e7f7c8646717
+SHA256: 1efc1a4af1ef67b3988a800ff723831b5b763f19d2dd4b670670c937ece04fd3
+SHA512: 84983ec261d95fdf6dae7441216b93d7ba9b2340ad8566d455734c53bcaafcc02bccc5d9afb8f774869aa4fd89d7afaabb2ca84f6637c03c52fc3843abd0742e
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.29.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 131915
+Depends: ca-certificates, curl, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, python3, usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.29.0-1_amd64.deb
+Size: 26162160
+MD5sum: 81668c142c433113e2780a219edba473
+SHA1: 27ed4a6df5f93615e7693e9f6771056cc32daf6a
+SHA256: 37b1e3baa20a342ed25526361bf0a666c6a8fdb6dd85f1fed811e135bc303f61
+SHA512: 96f7a1ba383fa22e6b3cd671817f509c4a110b1ab7af1b89bb288ba670bcae3c88a34bd631607ea4f3807c9f59e358ff895ebb72f4901771fcf8c9e731cad9bb
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.30.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 220512
+Depends: ca-certificates, curl, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, python3, usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.30.0-1_amd64.deb
+Size: 110580544
+MD5sum: fc79ba32cf2f58f91c4b92722c049ece
+SHA1: 54b3a2291e4e88c9c8378dbc3c9fb985054b3c9f
+SHA256: e9d2cc71da67a203cf50ae115b73430450aa6671d2f56f0c6a85b2e881b42777
+SHA512: 747b09b54412aece2984867a3a9ff485d5e9969282d62ef8070c1a96695b41aefc9dc51930246a1b764a4ad173955815cd4868d9f0b00f7bc206ad840297136e
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.31.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 58048
+Depends: ca-certificates, curl, dnsmasq-base, iw, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, nftables, python3, skyctl-driver-playerone (>= 1.2.3-1), skyctl-driver-qhy (>= 26.07.28-1), skyctl-driver-toupcam (>= 60.33015.20261024-1), skyctl-driver-zwo (>= 1.42-1), skyctl-sky-colour (>= 0.1.0~beta.5-1), usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.31.0-1_amd64.deb
+Size: 23477136
+MD5sum: cca437d950d6f6f06eed6587be0a2e91
+SHA1: 83675ba2a4c10600f383ad3ca69bcaad271cedb5
+SHA256: 92c0623c49faddaeafde2b6f6da133f30cc19a2c10d8de7e4f0ff09c34ec0ee9
+SHA512: 01e683836c646750eb7c66fbb7c39364880af6e21f688b51299b35190f8227b65668c9bcba050243e2f79e4ff75f0ee74efece6de86a3cd8d21ffc5866bd929e
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.32.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 63055
+Depends: ca-certificates, curl, dnsmasq-base, iw, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, nftables, python3, skyctl-driver-playerone (>= 1.2.3-1), skyctl-driver-qhy (>= 26.07.28-1), skyctl-driver-toupcam (>= 60.33015.20261024-1), skyctl-driver-zwo (>= 1.42-1), skyctl-sky-colour (>= 0.1.0~beta.5-1), usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.32.0-1_amd64.deb
+Size: 26806548
+MD5sum: 15b1093ba23058d3bac986f24bd3d3ef
+SHA1: d72fa5a30f801428851dc14d916b93a597a0405d
+SHA256: 0540c1efc3d95de672ff39d6df0aabe14b57789ceefac9a5d567c6a174fd70c8
+SHA512: a30d64b6e4344c9321b3253c448569e4f3e8769d31982aaaeeedd6067deb4840590f65933b301ef660a2fd30e2fb886ba82a95df0ab85a701748b54b44599c74
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.33.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 63779
+Depends: ca-certificates, curl, dnsmasq-base, iw, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, nftables, python3, skyctl-driver-playerone (>= 1.2.3-1), skyctl-driver-qhy (>= 26.07.28-1), skyctl-driver-toupcam (>= 60.33015.20261024-1), skyctl-driver-zwo (>= 1.42-1), skyctl-sky-colour (>= 0.1.0~beta.5-1), usbutils
+Recommends: bluez, avahi-daemon, avahi-utils, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.33.0-1_amd64.deb
+Size: 27064436
+MD5sum: 1c57452c24083c53b718afbd06dc9676
+SHA1: 69f56b2f892632afa1bede0c50e26e77ff089e28
+SHA256: 24eaf3bf2d14d8a3f4d0a2b35b8320c8d6abbec0c64c79284fac15db70cf4c7d
+SHA512: 2a0e3031b78f48ac588036d0c2bccf7658d299c1d2a4218d76806994335ecd9c126c04548b403695a606efe39d27e06de04da1bcc40c34432a3a1482bf04ad6b
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.33.1-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 64001
+Depends: ca-certificates, curl, dnsmasq-base, iw, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, nftables, python3, skyctl-driver-playerone (>= 1.2.3-1), skyctl-driver-qhy (>= 26.07.28-1), skyctl-driver-toupcam (>= 60.33015.20261024-1), skyctl-driver-zwo (>= 1.42-1), skyctl-sky-colour (>= 0.1.0~beta.5-1), usbutils
+Recommends: bluez, avahi-daemon, avahi-utils, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.33.1-1_amd64.deb
+Size: 27106936
+MD5sum: 35c9a247093d811eccb10aada1a6de54
+SHA1: acbe63211c431fc1d170c6231a4e49b35da38293
+SHA256: 3c0489ec93029f0d685424293fe999f8ccfd8240b695450913570dbf7a7240bc
+SHA512: 6770675563cf34ea8a18772a5a93d20c8d729c5cce8a45c76acd098841ac7a7c05fb909aff703c5474e6fab3f0591a30374889331e521b0a8f8a838508dfd7c3
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.34.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 64063
+Depends: ca-certificates, curl, dnsmasq-base, iw, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, nftables, python3, skyctl-driver-playerone (>= 1.2.3-1), skyctl-driver-qhy (>= 26.07.28-1), skyctl-driver-svbony (>= 1.13.4-1), skyctl-driver-toupcam (>= 60.33015.20261024-1), skyctl-driver-zwo (>= 1.42-1), skyctl-sky-colour (>= 0.1.0~beta.5-1), usbutils
+Recommends: bluez, avahi-daemon, avahi-utils, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.34.0-1_amd64.deb
+Size: 27131704
+MD5sum: 01e292cbbc9121a0e269f1af6bdb5742
+SHA1: a1a35cecb3cd948fe4b16b47d0106ba35e80e7b3
+SHA256: f0e4fb834427422422744106d14ad157f929190d1abab46c159439c765b4c16b
+SHA512: c7303e28673c084edb1b14bf592cbad96aa5ee1fd8b035f35c308d161ca4b720fd49af1644687709777c03bbc9db2dc1342e88053d25e2bea32edafb8ad888ab
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.35.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 64244
+Depends: ca-certificates, curl, dnsmasq-base, iw, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, nftables, python3, skyctl-driver-playerone (>= 1.2.3-1), skyctl-driver-qhy (>= 26.07.28-1), skyctl-driver-svbony (>= 1.13.4-1), skyctl-driver-toupcam (>= 60.33015.20261024-1), skyctl-driver-zwo (>= 1.42-1), skyctl-sky-colour (>= 0.1.0~beta.5-1), usbutils
+Recommends: bluez, avahi-daemon, avahi-utils, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.35.0-1_amd64.deb
+Size: 27175624
+MD5sum: 914c73698407b9e027442f0451f750a5
+SHA1: da114912667d1004579bd7dc202181e42b6cb0cb
+SHA256: eb05c5d7f6292d9eb07967f368443304e8161c36770011231c2527006895e0a2
+SHA512: 4d5f283e3f494a2b9a861d0c3ef69e816e1beed35ce3752e0da6f644c6ebab158ce8a1a9d8932531c8cd2237ab248cf58c0102cd188e3c201ccb1eeaf1b659fd
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.36.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 64514
+Depends: ca-certificates, curl, dnsmasq-base, iw, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, nftables, python3, skyctl-driver-playerone (>= 1.2.3-1), skyctl-driver-qhy (>= 26.07.28-1), skyctl-driver-svbony (>= 1.13.4-1), skyctl-driver-toupcam (>= 60.33015.20261024-1), skyctl-driver-zwo (>= 1.42-1), skyctl-sky-colour (>= 0.1.0~beta.5-1), usbutils
+Recommends: bluez, avahi-daemon, avahi-utils, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.36.0-1_amd64.deb
+Size: 27279464
+MD5sum: cb1d47c26c8ffbf4bd4f080bebbdab78
+SHA1: 0557e9c7e625a7caa61df4c2332588fd56a25f4e
+SHA256: 1e6dd152ab95cf21d0bfc1ba41be3c1874ba4da2fc610aa420916152585238d5
+SHA512: 9e892599ff41a5c22acaa7d1b5b65c9423937c356cde91466bd75f9dfdebf9ffa523bd6e01b9e29ca79c641fde9ccd84b147f5fbed0814600a17dd0bee2396fa
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl
+Architecture: amd64
+Version: 0.37.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 64484
+Depends: ca-certificates, curl, dnsmasq-base, iw, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, nftables, python3, skyctl-driver-playerone (>= 1.2.3-1), skyctl-driver-qhy (>= 26.07.28-1), skyctl-driver-svbony (>= 1.13.4-1), skyctl-driver-toupcam (>= 60.33015.20261024-1), skyctl-driver-zwo (>= 1.42-1), skyctl-sky-colour (>= 0.1.0~beta.5-1), usbutils
+Recommends: bluez, avahi-daemon, avahi-utils, astrometry.net, pciutils
+Filename: pool/main/amd64/skyctl_0.37.0-1_amd64.deb
+Size: 27290220
+MD5sum: bb7ccdc517f3fdd47529a4c6c83b7ee8
+SHA1: aaf8ff165eeb8c69a79c8a2375f8a75d7b260f8e
+SHA256: d372c920f8ad9a2e428220493a80e60f5bbe9137ee623ecbdec43aa881ad91f3
+SHA512: 8e6aff59f88ff497f7722ae0e7d7029e67c02876db26783130d094422e3b5d31154aa8c45f51fbc56f9ba6388b2e2e01d614c32ec30e9dbc4b1b078f9c68a0f5
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+
+Package: skyctl-sky-colour
+Architecture: all
+Version: 0.1.0~beta.5-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 81172
+Breaks: skyctl (<< 0.30.1)
+Replaces: skyctl (<< 0.30.1)
+Filename: pool/main/all/skyctl-sky-colour_0.1.0.beta.5-1_all.deb
+Size: 83380052
+MD5sum: da3600ce0ac86bd1c5abe7695061052a
+SHA1: 5c05cb9fd4cbc98333e80ca0861738c5506cd518
+SHA256: 3933f1e42f5bfe053f7591e6cc983d48b036f52372851533381868bcf8ad3566
+SHA512: 5eb729010b24d19d22b6318debab6c942fb4bb561724aaf35bd9e294952243d4c77f837561217fcfd41d152a1fd97063f34a1c8dbeb8db1f4e5771ec9b6a653d
+Homepage: https://skyctl.app
+Description: SkyCtl: the colour all-sky picture of the sky map
+ The DSS2 colour pictures (about 83 MB) that the sky map of SkyCtl draws when
+ zoomed in. A separate package so that updating the app does not download them
+ again. Without it the map is the same, with the data pack's own all-sky picture.
+ For non-commercial use (see /usr/share/doc/skyctl-sky-colour/copyright).
+

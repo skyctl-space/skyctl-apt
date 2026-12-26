@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: arm64 amd64
+Codename: stable
+Components: main
+Date: Sat, 26 Dec 2026 17:41:13 +0000
+Label: SkyCtl
+Origin: SkyCtl
+Suite: stable
+MD5Sum:
+ 5a37d9cf654fb63a8bd10c582e535f43              142 Release
+ 90f8d7e70523c204d73c99b64f4bada0            27724 main/binary-amd64/Packages
+ 2a160bb36e5b811c067cc79bbf62164a             6277 main/binary-amd64/Packages.gz
+ 9e57442be4bb6d4879e13b2ebbef001c            27719 main/binary-arm64/Packages
+ 29443240917b2b60eb3ae9f5813e60bc             6259 main/binary-arm64/Packages.gz
+SHA1:
+ 39764786335e043c7428959d42a74c880af8fbed              142 Release
+ 18cc4944d85a2790bdf5e5d892275ce5eabb9789            27724 main/binary-amd64/Packages
+ 40a3b2c3a8000aaf2b14d17448af586723adf8a8             6277 main/binary-amd64/Packages.gz
+ ca7a4bfef6cd997e7a9919b92d85ff31ded90b90            27719 main/binary-arm64/Packages
+ 31cfa9157a74c06a0357da7adf134c374358c270             6259 main/binary-arm64/Packages.gz
+SHA256:
+ f96eb963feb78c0e88a506998dc8df52d361a9c69fad676a0b44d241b80720ba              142 Release
+ 6a455686be73cfce110637649849948db1e8713176af0a8e35dad01d203ae45b            27724 main/binary-amd64/Packages
+ a13fc327b141e03eb3c31338a2e170329bfd0d5f2a54fcfdc1207f7960f84b59             6277 main/binary-amd64/Packages.gz
+ 1381c08dd8b53f3d7474dc53e0fce6f02396b672afd8548a3e198c4769e6e440            27719 main/binary-arm64/Packages
+ 783ca411bec66fffacb6e0952f54430a73a8cb4316ab5bf12dcc6089e19a00b8             6259 main/binary-arm64/Packages.gz
+SHA512:
+ a2827933f4cfcd3c3e0b7054b2292a062364dff0cdaaeee760193105e4113274f81b4edfb3c257ec8474223d0ba614f73878bd486007a41bd6e420f54b4e2c0a              142 Release
+ c0d9a076a2fb8b608d212216649d6e657c829452828939fdef13caa1c03f8cd3c59ccee1b868113a4c9927c31c3c6b93c3efa43897267a887dca27338a2fe3e0            27724 main/binary-amd64/Packages
+ 776ca644d2d8f89130a88c93a2f01e86847ca0b7fc16392f06d06dac37dbbafd10d672c4f674265b4724e5b42635a1e949b50fd12d30543519ca53ee4f0d7829             6277 main/binary-amd64/Packages.gz
+ ccaea2f41a6e45d8a96a687c7ac7b72962e86c9746e338c3364f28062ab38e4f8b2688f236c1f0f9dc5b52799b0561c9eb3755b45320afa1ca9834d134fd3ea7            27719 main/binary-arm64/Packages
+ 403396392cc05440d3cd26b5e2768c6a92c46ee369cb450f0f34d2b4cefdece516ccf937d31e910bf98c6c19e9f04ceaee1030b16ecd02f9b6a3da4a8d3ead79             6259 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQA8fLk3F0fepIriJNX1UcuVyricQUCay/8OQAKCRBX1UcuVyri
+cUk+AP9w/JjLiGQcnD5Gg9a9bM6qF7PNwtU7kcGWwSNa9drafgEAjT69LiR3tGgH
+TiivgpT/S+GqBjW+j745rceiAWtAQQw=
+=+ChX
+-----END PGP SIGNATURE-----
