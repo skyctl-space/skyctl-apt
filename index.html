@@ -1,0 +1,8 @@
+<!doctype html><title>SkyCtl apt repository</title>
+<h1>SkyCtl</h1>
+<p><a href="https://skyctl.app/skyctl/manual/">User manual</a></p>
+<h2>apt repository</h2>
+<pre>curl -fsSL https://apt.skyctl.app/skyctl.gpg | sudo tee /usr/share/keyrings/skyctl-archive-keyring.gpg &gt;/dev/null
+echo "deb [signed-by=/usr/share/keyrings/skyctl-archive-keyring.gpg arch=$(dpkg --print-architecture)] https://apt.skyctl.app stable main" | sudo tee /etc/apt/sources.list.d/skyctl.list
+sudo apt update &amp;&amp; sudo apt install skyctl</pre>
+<p>For a Raspberry Pi (arm64) or an x86-64 Linux computer (amd64); the architecture is taken from your system.</p>

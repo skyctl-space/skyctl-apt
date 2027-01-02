@@ -1,0 +1,31 @@
+Architectures: arm64 amd64
+Codename: stable
+Components: main
+Date: Sat, 02 Jan 2027 16:11:40 +0000
+Label: SkyCtl
+Origin: SkyCtl
+Suite: stable
+MD5Sum:
+ 8493d2a375f376381a5dad39daf631df              142 Release
+ 6411b39b5b56f44239d9c6f65d901fbe            40114 main/binary-amd64/Packages
+ e70e58aa8418db3a200ae2e2451a37c8             8213 main/binary-amd64/Packages.gz
+ 3e582b43d06e2360f20873b4139c51a0            40109 main/binary-arm64/Packages
+ 2587742e44bc785413610763e38b7868             8193 main/binary-arm64/Packages.gz
+SHA1:
+ f3128b48c88c7257d291556734b990fbe92c8d83              142 Release
+ 3d79a1dea350227941739d2f1c70f5a8c77a67da            40114 main/binary-amd64/Packages
+ 8af98b8eac372f1e0c458a730426c25146a5c364             8213 main/binary-amd64/Packages.gz
+ a76f53dcd9e202033e53708ffa84f3b90ed47186            40109 main/binary-arm64/Packages
+ bc42f42786653dd6b8b39414ad49f8fb9d177f26             8193 main/binary-arm64/Packages.gz
+SHA256:
+ ec0a8e08378340b7608e4cc613a0d13b130fb7d652db6396210124e002fa45cb              142 Release
+ 2049bb0685abe7fa0fd03421de75f06725fb83e4c979078f689ff8f66cb33d84            40114 main/binary-amd64/Packages
+ f65f9aa742b470e1b32738c9153188c91357ac300dfe9dafca769e12a9180492             8213 main/binary-amd64/Packages.gz
+ c9a4c92a1fce6c7483380f233ab7c9a7859fefc113776c632ceeff38dbda33b4            40109 main/binary-arm64/Packages
+ 6b5ac17c00292275a11207a871a11a4c831400ad84bb2b47139228038696ac55             8193 main/binary-arm64/Packages.gz
+SHA512:
+ 0b010684b9e473d3cb1902d98cdc1a49970c3a691ec05270f3d6a5c81d65595866a6dc89203b5bf465eafe158072d419c6a2a6abfbd66059601c8f11250ae27e              142 Release
+ 52d4ef1ec76af9acf18c288d90884b1e63bcd76469b74656a37d51e0097ef98f5097c1713319149c1e6a690938d6393bb045a3f5fac86bf72abfaa6b085ef778            40114 main/binary-amd64/Packages
+ 64af9830907528226d4798a5f39aacc0caf323c4e018f9ee58c43cfa622a08e9ed7cbf96cc9ec03c529bdbd29d4eec9f74955d619a01ad1e777089944cfbb84e             8213 main/binary-amd64/Packages.gz
+ 7016b4cc33a7aa9ed76c17d094b7ede5691fcd05c1ccc9929221e0c3cb1621f096f9d41a9c17767a7d47f40a6d60fc186ae3ef441c93c0743fbc08793a7d6c0e            40109 main/binary-arm64/Packages
+ ac4260a4788110bbc64d8cf3a25a2fce3c1eb2d488e31cf101cdeb49f90f9dc0404fcc4a07783385ee5cdd4f3ba3972fd232b17d4459fc20ed87f7809574be00             8193 main/binary-arm64/Packages.gz
